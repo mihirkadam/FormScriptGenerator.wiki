@@ -9,7 +9,7 @@
 
 ![Import Solution](https://github.com/mihirkadam/FormScriptGenerator/blob/master/Form%20Script%20Generator/Form%20Script%20Generator/Images/Installation-6.png?raw=true)
 
-![Import Solution](https://github.com/mihirkadam/FormScriptGenerator/blob/master/Form%20Script%20Generator/Form%20Script%20Generator/Images/Installation-7.png?raw=true)
+![Import Solution](https://raw.githubusercontent.com/mihirkadam/FormScriptGenerator/master/Form%20Script%20Generator/Form%20Script%20Generator/Images/Installation-7.png)
 
 ![Import Solution](https://github.com/mihirkadam/FormScriptGenerator/blob/master/Form%20Script%20Generator/Form%20Script%20Generator/Images/Installation-8.png?raw=true)
 
