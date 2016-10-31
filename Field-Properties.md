@@ -11,6 +11,7 @@ Sets the data value for an attribute
 #getValue
 Gets the data value for an attribute
 ```javascript
+///get value from telephone field(String Type)
  var telephoneNumber = MK.FSGEntity.field.telephone1.value;
 ```
 
@@ -28,7 +29,7 @@ This method will return one of the following string values:
 - optionset
 - string
 ```javascript
-  // get attribute type of (Option Set Field)
+  // get attributeType of (Option Set Field)
    var attributeType = MK.FSGEntity.field.industrycode.attributeType;
 ```
 
@@ -50,4 +51,18 @@ This method will return one of the following string values or null:
 ```javascript
 //get format
 var format = MK.FSGEntity.field.name.format;
+```
+
+#getIsDirty
+Gets a Boolean value that indicates if any fields in the form have been modified.
+```javascript
+        //get isDirty
+var changeFlag = MK.FSGEntity.field.telephone1.isDirty;
+```
+
+#getIsPartyList
+Gets True value if the lookup attribute is a partylist, otherwise false.
+```javascript
+      //getIsPartyList
+        var isPartyListType = MK.FSGEntity.field.primarycontactid.isPartyList;
 ```
