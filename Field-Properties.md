@@ -1,6 +1,6 @@
 #setValue
 Sets the data value for an attribute.
- > Type : Any
+- **Type : Any**
 ```javascript
 //set value to name field(String Type)
 MK.FSGEntity.field.name.value = "Demo Example";
@@ -11,7 +11,7 @@ MK.FSGEntity.field.primarycontactid.value = [{ id: "B7748671-5C8C-E611-80EC-C434
 
 #getValue
 Gets the data value for an attribute.
- > Type : Any
+- **Type : Any**
 ```javascript
 //get value from telephone field(String Type)
 var telephoneNumber = MK.FSGEntity.field.telephone1.value;
@@ -19,7 +19,7 @@ var telephoneNumber = MK.FSGEntity.field.telephone1.value;
 
 #getAttributeType 
 Gets the type of attribute.
- > Type : String<br />
+- **Type : String**<br />
 This method will return one of the following string values:
 - boolean
 - datetime
