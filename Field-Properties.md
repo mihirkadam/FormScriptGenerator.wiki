@@ -1,6 +1,6 @@
 #setValue
 Sets the data value for an attribute.
-**- Type : Any**
+- **Type : Any**
 ```javascript
 //set value to name field(String Type)
 MK.FSGEntity.field.name.value = "Demo Example";
