@@ -31,3 +31,23 @@ This method will return one of the following string values:
   // get attribute type of (Option Set Field)
    var attributeType = MK.FSGEntity.field.industrycode.attributeType;
 ```
+
+#getFormat
+Gets formatting options for the attribute.
+This method will return one of the following string values or null:
+- date
+- datetime
+- duration
+- email
+- language
+- none
+- phone
+- text
+- textarea
+- tickersymbol
+- timezone
+- url
+```javascript
+//get format
+var format = MK.FSGEntity.field.name.format;
+```
