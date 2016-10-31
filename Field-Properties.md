@@ -66,3 +66,42 @@ Gets True value if the lookup attribute is a partylist, otherwise false.
 //getIsPartyList
 var isPartyListType = MK.FSGEntity.field.primarycontactid.isPartyList;
 ```
+
+#getMaxLength
+Gets the maximum length of a string or memo attribute.
+```javascript
+//getMaxLength
+var length = MK.FSGEntity.field.name.maxLength;
+```
+
+#getName
+Gets the logical name of the attribute.
+```javascript
+//getName
+var logicalName = MK.FSGEntity.field.primarycontactid.name;
+```
+
+#getUserPrivilege
+Indicating if the user can create, read or update data values for an attribute.
+The object has three Boolean properties:
+- canRead
+- canUpdate
+- canCreate
+```javascript
+//getUserPrivilege
+var privilege = MK.FSGEntity.field.telephone1.userPrivilege;
+```
+
+
+
+#getMax
+Indicating the maximum allowed value for an attribute.
+- Type : Number
+```javascript
+//getMax
+var maxValue = MK.FSGEntity.field.creditlimit.max;
+```
+
+
+
+
