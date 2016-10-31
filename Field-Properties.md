@@ -1,7 +1,8 @@
 #setValue
 Sets the data value for an attribute.
-- **Type : Any**
 ```javascript
+//Type : Any
+
 //set value to name field(String Type)
 MK.FSGEntity.field.name.value = "Demo Example";
 
@@ -11,15 +12,13 @@ MK.FSGEntity.field.primarycontactid.value = [{ id: "B7748671-5C8C-E611-80EC-C434
 
 #getValue
 Gets the data value for an attribute.
-- **Type : Any**
 ```javascript
-//get value from telephone field(String Type)
+//Type : Any
 var telephoneNumber = MK.FSGEntity.field.telephone1.value;
 ```
 
 #getAttributeType 
-Gets the type of attribute.
-- **Type : String**<br />
+Gets the type of attribute.<br/>
 This method will return one of the following string values:
 - boolean
 - datetime
@@ -32,13 +31,13 @@ This method will return one of the following string values:
 - optionset
 - string
 ```javascript
-/// get attributeType of (Option Set Field)
+///Type : String
 var attributeType = MK.FSGEntity.field.industrycode.attributeType;
 ```
 
 #getFormat
 Gets formatting options for the attribute.
-- **Type : String**<br />
+<br/>
 This method will return one of the following string values or null:
 - date
 - datetime
@@ -53,52 +52,51 @@ This method will return one of the following string values or null:
 - timezone
 - url
 ```javascript
-///get format
+///Type : String
 var format = MK.FSGEntity.field.name.format;
 ```
 
 #getIsDirty
 Gets a Boolean value that indicates if any fields in the form have been modified.
-- **Type : Boolean**
+
 ```javascript
-//get isDirty
+//Type : Boolean
 var changeFlag = MK.FSGEntity.field.telephone1.isDirty;
 ```
 
 #getIsPartyList
 Gets True value if the lookup attribute is a partylist, otherwise false.
-- **Type : Boolean**
+
 ```javascript
-//getIsPartyList
+//Type : Boolean
 var isPartyListType = MK.FSGEntity.field.primarycontactid.isPartyList;
 ```
 
 #getMaxLength
 Gets the maximum length of a string or memo attribute.
-- **Type : Number**
 ```javascript
-//getMaxLength
+//Type : Number
 var length = MK.FSGEntity.field.name.maxLength;
 ```
 
 #getName
 Gets the logical name of the attribute.
-- **Type : String**
+
 ```javascript
-//getName
+//Type : String
 var logicalName = MK.FSGEntity.field.primarycontactid.name;
 ```
 
 #getUserPrivilege
 Indicating if the user can create, read or update data values for an attribute.
-- **Type : Object** <br />
+
 The object has three Boolean properties:
 - canRead
 - canUpdate
 - canCreate
 
 ```javascript
-//getUserPrivilege
+//Type : Object
 var privilege = MK.FSGEntity.field.telephone1.userPrivilege;
 ```
 
