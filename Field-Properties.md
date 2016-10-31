@@ -1,44 +1,4 @@
-                       1. setValue 
-                       2. setValue 
-                       3. getAttributeType 
-                       4. getFormat
-                       5. getIsDirty
-                       6. getIsPartyList
-                       7. getMaxLength
-                       8. getName
-                       9. getUserPrivilege 
-                       10. getMax
-                       11. getMin
-                       12. getPrecision
-                       13. getRequiredLevel
-                       14. setRequiredLevel
-                       15. getSubmitMode
-                       16. setSubmitMode
-                       17. getDisabled
-                       18. setDisabled
-                       19. getLabel
-                       20. setLabel
-                       21. setFocus
-                       22. getVisible
-                       23. setVisible
-                       24. fireOnChange
-                       25. addCustomView
-                       26. getDefaultView
-                       27. setDefaultView
-                       28. setNotification
-                       29. clearNotification
-                       30. addPreSearch
-                       31. removePreSearch
-                       32. addCustomFilter
-                       33. getInitialValue
-                       34. getSelectedOption
-                       35. getOptions
-                       36. getText
-                       37. getShowTime
-                       38. setShowTime 
-                       39. addOnKeyPress
-                       40. removeOnKeyPress
-                       41. fireOnKeyPress
-                       42. showAutoComplete
-                       43. hideAutoComplete
-                       44. getAttribute
+#setValue : sets the data value for an attribute.
+```javascript
+  MK.FSGEntity.field.name.value = "Demo Example";
+```
