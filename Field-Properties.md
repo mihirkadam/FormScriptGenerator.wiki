@@ -152,6 +152,7 @@ One of the following values
 - always
 - never
 - dirty
+
  ```javascript
 //Type : String
 var submitMode = MK.FSGEntity.field.websiteurl.submitMode;
