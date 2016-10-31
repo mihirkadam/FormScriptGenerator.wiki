@@ -109,6 +109,50 @@ Indicating the maximum allowed value for an attribute.
 var maxValue = MK.FSGEntity.field.creditlimit.max;
 ```
 
+#getMin
+Indicating the minimum allowed value for an attribute.
+```javascript
+//Type : Number
+var minValue = MK.FSGEntity.field.creditlimit.min;
+```
 
+#getPrecision
+The number of digits allowed to the right of the decimal point.
+```javascript
+//Type : Number
+var precision = MK.FSGEntity.field.creditlimit.precision;
+```
 
+#getRequiredLevel
+Indicating whether a value for the attribute is required or recommended.<br/>
+Returns one of the three possible values:
+- none
+- required
+- recommended
+```javascript
+//Type : String
+var requiredLevel = MK.FSGEntity.field.name.requiredLevel;
+```
 
+#setRequiredLevel
+Sets whether data is required or recommended for the attribute before the record can be saved.<br/>
+One of the following values
+- none
+- required
+- recommended
+
+```javascript
+//Type : String
+MK.FSGEntity.field.telephone1.requiredLevel = "required";
+```
+
+#getSubmitMode
+Indicating when data from the attribute will be submitted when the record is saved.
+One of the following values
+- always
+- never
+- dirty
+ ```javascript
+//Type : String
+var submitMode = MK.FSGEntity.field.websiteurl.submitMode;
+```
