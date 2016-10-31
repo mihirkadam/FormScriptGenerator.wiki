@@ -106,9 +106,8 @@ var privilege = MK.FSGEntity.field.telephone1.userPrivilege;
 
 #getMax
 Indicating the maximum allowed value for an attribute.
-- **Type : Number**
 ```javascript
-//getMax
+//Type : Number
 var maxValue = MK.FSGEntity.field.creditlimit.max;
 ```
 
