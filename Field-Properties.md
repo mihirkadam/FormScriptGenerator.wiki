@@ -19,7 +19,7 @@ var telephoneNumber = MK.FSGEntity.field.telephone1.value;
 
 #getAttributeType 
 Gets the type of attribute.
-- Type : String
+- Type : String<br />
 This method will return one of the following string values:
 - boolean
 - datetime
@@ -38,7 +38,7 @@ var attributeType = MK.FSGEntity.field.industrycode.attributeType;
 
 #getFormat
 Gets formatting options for the attribute.
-- Type : String
+- Type : String<br />
 This method will return one of the following string values or null:
 - date
 - datetime
@@ -91,7 +91,7 @@ var logicalName = MK.FSGEntity.field.primarycontactid.name;
 
 #getUserPrivilege
 Indicating if the user can create, read or update data values for an attribute.
-- Type : Object
+- Type : Object <br />
 The object has three Boolean properties:
 - canRead
 - canUpdate
