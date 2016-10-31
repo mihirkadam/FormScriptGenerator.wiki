@@ -87,6 +87,8 @@ The object has three Boolean properties:
 - canRead
 - canUpdate
 - canCreate
+
+- Type : object
 ```javascript
 //getUserPrivilege
 var privilege = MK.FSGEntity.field.telephone1.userPrivilege;
