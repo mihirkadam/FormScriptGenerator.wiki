@@ -1,11 +1,33 @@
 #setValue
 Sets the data value for an attribute
 ```javascript
+ ///set value to name field(String Type)
   MK.FSGEntity.field.name.value = "Demo Example";
+
+  //set value to customer field(Lookup Type)
+  MK.FSGEntity.field.primarycontactid.value = [{ id: "B7748671-5C8C-E611-80EC-C4346BAD4674", name: "Test 1", entityType: "contact" }];
 ```
 
 #getValue
 Gets the data value for an attribute
 ```javascript
  var telephoneNumber = MK.FSGEntity.field.telephone1.value;
+```
+
+#getAttributeType 
+Gets the type of attribute.
+This method will return one of the following string values:
+- boolean
+- datetime
+- decimal
+- double
+- integer
+- lookup
+- memo
+- money
+- optionset
+- string
+```javascript
+  // get attribute type of (Option Set Field)
+   var attributeType = MK.FSGEntity.field.industrycode.attributeType;
 ```
