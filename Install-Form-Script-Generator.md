@@ -4,8 +4,6 @@
 
 ![Import Solution](https://github.com/mihirkadam/FormScriptGenerator/blob/master/Form%20Script%20Generator/Form%20Script%20Generator/Images/Installation-2.png?raw=true)
 
-***
-
 3. Double click on Form Script solution and you will see below page in the configuration section.
 ![Import Solution](https://github.com/mihirkadam/FormScriptGenerator/blob/master/Form%20Script%20Generator/Form%20Script%20Generator/Images/Installation-3.png?raw=true)
 
