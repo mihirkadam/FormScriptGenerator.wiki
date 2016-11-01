@@ -3,7 +3,7 @@ After [installation](https://github.com/mihirkadam/FormScriptGenerator/wiki/Inst
 
 ![configuration ](https://github.com/mihirkadam/FormScriptGenerator/raw/master/Form%20Script%20Generator/Form%20Script%20Generator/Images/Configuration-1.png?raw=true)
 
-- Make sure you both files in CRM form libraries. Order of JavaScript files does not matter.
+- Add both files in CRM form libraries. Order of JavaScript files does not matter.
 
 ![configuration ](https://github.com/mihirkadam/FormScriptGenerator/raw/master/Form%20Script%20Generator/Form%20Script%20Generator/Images/Configuration-2.png?raw=true)
 
