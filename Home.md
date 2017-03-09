@@ -1,4 +1,4 @@
-Welcome to the Form-Script-Generator wiki!
+Welcome to the Form Script Generator wiki!
 
 ## Features: 
 1. No need to remember the logical name of the field.
