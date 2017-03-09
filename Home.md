@@ -8,4 +8,7 @@ Welcome to the Form-Script-Generator wiki!
 5. No unsupported customization 
 
 Kindly follow below steps to use Form Script Generator and speed up your development.
-1. [Installation](/wiki/Installation)
+
+1.[Installation](/mihirkadam/FormScriptGenerator/wiki/Installation)
+2.[Configuration](/mihirkadam/FormScriptGenerator/wiki/Configuration)
+3.[Examples](/mihirkadam/FormScriptGenerator/wiki/Examples)
