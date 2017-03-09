@@ -6,3 +6,6 @@ Welcome to the Form-Script-Generator wiki!
 3. Auto field validation if selected field is not present the form.
 4. Full support for Mobile, Tablet and web browser. 
 5. No unsupported customization 
+
+Kindly follow below steps to use Form Script Generator and speed up your development.
+1. [Installation](/wiki/Installation)
