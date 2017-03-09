@@ -3,7 +3,7 @@ Welcome to the Form-Script-Generator wiki!
 ## Features: 
 1. No need to remember the logical name of the field.
 2. Field properties will be filtered by data type.
-3. Auto field validation if selected field is not present the form.
+3. Auto field validation if selected field/tab/section is not present the form.
 4. Full support for Mobile, Tablet and web browser. 
 5. No unsupported customization 
 
