@@ -27,4 +27,4 @@
 
 ***
 
-**Note:** After you add any new field for the selected entity and you want to use it in form script then you need to download entity model for that entity and replace with the previous model. Please do not make any modification to both files downloaded from Form Script Generator solution except MK.FSG.UserSettings in entity model file.
+**Note:** After you add any new field for the selected entity and you want to use it in form script then you need to download entity model for that entity and replace with the previous model. Please do not make any modification to both files downloaded from Form Script Generator solution.
