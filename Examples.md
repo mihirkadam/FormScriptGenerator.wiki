@@ -15,16 +15,6 @@
 
 var ExampleFSG = {
 
-    onLoad: function () {
-        // Make sure that you have register this function onLoad event in form script. This function should be first in onLoad event handler.
-        // Initialize new MK.Model and assigned to a global variable.
-        //   var test = { processFields: { name: "", dataType: "" }, }
-        //  MK.FSGEntity = new MK.Model("test");
-
-        //add On Key Press
-        //   MK.FSGEntity.field.name.addOnKeyPress = ExampleFSG.autoComplete;
-    },
-
     setFormFields: function () {
 
         /// <summary>
@@ -313,7 +303,62 @@ var ExampleFSG = {
         //getTimeZoneOffsetMinutes
         var timeZoneOffset = MK.FSGEntity.context.timeZoneOffsetMinutes;
     },
-  
+   tabProperties: function () {
+        "use strict";
+
+        //getVisible
+        var isVisible = MK.FSGEntity.tab.DETAILS_TAB.visible;
+
+        //setVisible
+        MK.FSGEntity.tab.DETAILS_TAB.visible = false;
+
+        //getDisplayState
+        var displayState = MK.FSGEntity.tab.DETAILS_TAB.displayState;
+
+        //setDisplayState
+        MK.FSGEntity.tab.DETAILS_TAB.displayState = "collapsed";
+
+        //setFocus
+        MK.FSGEntity.tab.DETAILS_TAB.focus = true;
+
+        //getLabel
+        var lable = MK.FSGEntity.tab.DETAILS_TAB.label
+
+        //setLabel
+        MK.FSGEntity.tab.DETAILS_TAB.label = "Details Tab";
+
+        //getName
+        var name = MK.FSGEntity.tab.DETAILS_TAB.name;
+
+        //getParent
+        var parent = MK.FSGEntity.tab.DETAILS_TAB.parent;
+
+    },
+    sectionProperties: function () {
+        "use strict";
+
+        //getLabel
+        var label = MK.FSGEntity.tab.DETAILS_TAB.section.COMPANY_PROFILE.label;
+
+        //setLabel
+        MK.FSGEntity.tab.DETAILS_TAB.section.COMPANY_PROFILE.label = "Company Details";
+
+        //getName
+        var name = MK.FSGEntity.tab.DETAILS_TAB.section.BILLING.name;
+
+        //getParent;
+        var parent = MK.FSGEntity.tab.DETAILS_TAB.section.MARKETING.parent;
+
+        //setVisible
+        MK.FSGEntity.tab.DETAILS_TAB.section.MARKETING.visible = false;
+
+        //getVisible
+        var getVisible = MK.FSGEntity.tab.DETAILS_TAB.section.MARKETING.visible;
+
+    },
+    onLoad: function () {
+
+    },
 };
 
 
