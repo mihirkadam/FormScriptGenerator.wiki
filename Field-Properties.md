@@ -10,14 +10,14 @@ MK.FSGEntity.field.name.value = "Demo Example";
 MK.FSGEntity.field.primarycontactid.value = [{ id: "B7748671-5C8C-E611-80EC-C4346BAD4674", name: "Test 1", entityType: "contact" }];
 ```
 
-#getValue
+# getValue
 Gets the data value for an attribute.
 ```javascript
 //Type : Any
 var telephoneNumber = MK.FSGEntity.field.telephone1.value;
 ```
 
-#getAttributeType 
+# getAttributeType 
 Gets the type of attribute.<br/>
 This method will return one of the following string values:
 - boolean
@@ -35,7 +35,7 @@ This method will return one of the following string values:
 var attributeType = MK.FSGEntity.field.industrycode.attributeType;
 ```
 
-#getFormat
+# getFormat
 Gets formatting options for the attribute.
 <br/>
 This method will return one of the following string values or null:
@@ -56,7 +56,7 @@ This method will return one of the following string values or null:
 var format = MK.FSGEntity.field.name.format;
 ```
 
-#getIsDirty
+# getIsDirty
 Gets a Boolean value that indicates if any fields in the form have been modified.
 
 ```javascript
@@ -64,7 +64,7 @@ Gets a Boolean value that indicates if any fields in the form have been modified
 var changeFlag = MK.FSGEntity.field.telephone1.isDirty;
 ```
 
-#getIsPartyList
+# getIsPartyList
 Gets True value if the lookup attribute is a partylist, otherwise false.
 
 ```javascript
@@ -72,14 +72,14 @@ Gets True value if the lookup attribute is a partylist, otherwise false.
 var isPartyListType = MK.FSGEntity.field.primarycontactid.isPartyList;
 ```
 
-#getMaxLength
+# getMaxLength
 Gets the maximum length of a string or memo attribute.
 ```javascript
 //Type : Number
 var length = MK.FSGEntity.field.name.maxLength;
 ```
 
-#getName
+# getName
 Gets the logical name of the attribute.
 
 ```javascript
@@ -87,7 +87,7 @@ Gets the logical name of the attribute.
 var logicalName = MK.FSGEntity.field.primarycontactid.name;
 ```
 
-#getUserPrivilege
+# getUserPrivilege
 Indicating if the user can create, read or update data values for an attribute.
 
 The object has three Boolean properties:
@@ -102,28 +102,28 @@ var privilege = MK.FSGEntity.field.telephone1.userPrivilege;
 
 
 
-#getMax
+# getMax
 Indicating the maximum allowed value for an attribute.
 ```javascript
 //Type : Number
 var maxValue = MK.FSGEntity.field.creditlimit.max;
 ```
 
-#getMin
+# getMin
 Indicating the minimum allowed value for an attribute.
 ```javascript
 //Type : Number
 var minValue = MK.FSGEntity.field.creditlimit.min;
 ```
 
-#getPrecision
+# getPrecision
 The number of digits allowed to the right of the decimal point.
 ```javascript
 //Type : Number
 var precision = MK.FSGEntity.field.creditlimit.precision;
 ```
 
-#getRequiredLevel
+# getRequiredLevel
 Indicating whether a value for the attribute is required or recommended.<br/>
 Returns one of the three possible values:
 - none
@@ -134,7 +134,7 @@ Returns one of the three possible values:
 var requiredLevel = MK.FSGEntity.field.name.requiredLevel;
 ```
 
-#setRequiredLevel
+# setRequiredLevel
 Sets whether data is required or recommended for the attribute before the record can be saved.<br/>
 One of the following values
 - none
@@ -146,7 +146,7 @@ One of the following values
 MK.FSGEntity.field.telephone1.requiredLevel = "required";
 ```
 
-#getSubmitMode
+# getSubmitMode
 Indicating when data from the attribute will be submitted when the record is saved.
 One of the following values
 - always
