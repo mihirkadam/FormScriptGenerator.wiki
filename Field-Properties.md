@@ -159,13 +159,34 @@ var submitMode = MK.FSGEntity.field.websiteurl.submitMode;
 ```
 
 # setSubmitMode
-Sets whether data from the attribute will be submitted when the record is saved.
+Sets whether data from the attribute will be submitted when the record is saved.<br/>
 One of the following values:
 1. always: The data is always sent with a save.
 2. never: The data is never sent with a save. When this is used the field(s) in the form for this attribute cannot be edited.
-3. dirty: Default behavior. The data is sent with the save when it has changed
+3. dirty: Default behaviour. The data is sent with the save when it has changed
 
  ```javascript
 //Type : String
-var submitMode = MK.FSGEntity.field.websiteurl.submitMode;
+MK.FSGEntity.field.websiteurl.submitMode = "always";
+```
+
+# getDisabled
+Returns whether the control is disabled.
+ ```javascript
+//Type : Boolean
+var isDisabled = MK.FSGEntity.field.websiteurl.disabled;
+```
+
+# setDisabled
+Sets whether the control is disabled.
+ ```javascript
+//Type : Boolean
+MK.FSGEntity.field.name.disabled = true;
+```
+
+# getLabel
+Get the name assigned to the control.
+ ```javascript
+//Type : String
+var label = MK.FSGEntity.field.websiteurl
 ```
