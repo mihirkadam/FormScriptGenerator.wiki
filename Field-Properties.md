@@ -190,3 +190,24 @@ Get the name assigned to the control.
 //Type : String
 var label = MK.FSGEntity.field.websiteurl
 ```
+
+# setLabel
+Sets the label for the control.
+ ```javascript
+//Type : String
+MK.FSGEntity.field.fax.label = "Alternate Number";
+```
+
+# setFocus
+Sets the focus on the control.
+ ```javascript
+//Type : Boolean
+MK.FSGEntity.field.fax.focus = true;
+```
+
+# getVisible
+Returns a value that indicates whether the control is currently visible.
+ ```javascript
+//Type : Boolean
+var isVisible = MK.FSGEntity.field.websiteurl.visible;
+```
