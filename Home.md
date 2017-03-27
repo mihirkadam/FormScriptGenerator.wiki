@@ -19,6 +19,7 @@ To know more about what all SDK properties present in Form Script generator plea
 1. [Field Properties](/mihirkadam/FormScriptGenerator/wiki/Field-Properties)
 2. [Form Properties](/mihirkadam/FormScriptGenerator/wiki/Form-Properties)
 3. [Context Properties](/mihirkadam/FormScriptGenerator/wiki/Context-Properties)
-4. [Tab Properties](/mihirkadam/FormScriptGenerator/wiki/Tab-Properties)
-5. [Section Properties](/mihirkadam/FormScriptGenerator/wiki/Section-Properties)
+4. [Entity Properties](/mihirkadam/FormScriptGenerator/wiki/Entity-Properties)
+5. [Tab Properties](/mihirkadam/FormScriptGenerator/wiki/Tab-Properties)
+6. [Section Properties](/mihirkadam/FormScriptGenerator/wiki/Section-Properties)
 
