@@ -157,3 +157,15 @@ One of the following values
 //Type : String
 var submitMode = MK.FSGEntity.field.websiteurl.submitMode;
 ```
+
+# setSubmitMode
+Sets whether data from the attribute will be submitted when the record is saved.
+One of the following values:
+1. always: The data is always sent with a save.
+2. never: The data is never sent with a save. When this is used the field(s) in the form for this attribute cannot be edited.
+3. dirty: Default behavior. The data is sent with the save when it has changed
+
+ ```javascript
+//Type : String
+var submitMode = MK.FSGEntity.field.websiteurl.submitMode;
+```
