@@ -53,14 +53,6 @@ Sets a value that indicates whether the control is visible.
 MK.FSGEntity.tab.DETAILS_TAB.visible = false;
 ```
 
-# setVisible
-Sets a value that indicates whether the control is visible.
-```javascript
-
-//setVisible
-MK.FSGEntity.tab.DETAILS_TAB.visible = false;
-```
-
 # getParent
 Returns the Xrm.Page.ui (client-side reference) object
 ```javascript
