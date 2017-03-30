@@ -211,3 +211,38 @@ Returns a value that indicates whether the control is currently visible.
 //Type : Boolean
 var isVisible = MK.FSGEntity.field.websiteurl.visible;
 ```
+
+# setVisible
+True if the control should be visible; otherwise, false.
+ ```javascript
+//Type : Boolean
+MK.FSGEntity.field.websiteurl.visible = true;
+```
+
+# fireOnChange
+Causes the OnChange event to occur on the attribute so that any script associated to that event can execute.
+ ```javascript
+//Type : Boolean
+MK.FSGEntity.field.description.fireOnChange = true;
+```
+
+# addCustomView
+Adds a new view for the lookup dialog box.
+Object contains parameter
+1.viewId
+          Type:String: The string representation of a GUID for a view.
+2.entityName
+          Type: String: The name of the entity.
+3.viewDisplayName
+          Type: String: The name of the view.
+4.fetchXml
+          Type: String: The fetchXml query for the view.
+5.layoutXml
+          Type:String: The XML that defines the layout of the view.
+6.isDefault
+          Type: Boolean: Whether the view should be the default view.
+
+ ```javascript
+//Type : Object
+Pending
+```
