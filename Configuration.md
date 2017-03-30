@@ -1,4 +1,4 @@
-After [installation](https://github.com/mihirkadam/FormScriptGenerator/wiki/Installation) is completed next step is to configure Form Script Generator.
+After [installation](https://github.com/mihirkadam/FormScriptGenerator/wiki/Installation) next step is to configure Form Script Generator.
 - Add Form Script Generator library and Entity model file in visual studio project. Make sure that your both files along with your form customization file should be in the same project. It is ok if they are on the same project but in the different folder structure.
 
 ![configuration ](https://github.com/mihirkadam/FormScriptGenerator/raw/master/Form%20Script%20Generator/Form%20Script%20Generator/Images/Configuration-1.png?raw=true)
