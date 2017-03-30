@@ -14,7 +14,7 @@
 
 * Double click on Form Script solution and you will see below page in the configuration section.
 ![Import Solution](https://github.com/mihirkadam/FormScriptGenerator/blob/master/Form%20Script%20Generator/Form%20Script%20Generator/Images/Installation-6.png?raw=true)
-* The first step is to download form script generator library(constant throughout organisation). This file contains all business logic and SKD properties. After you click on download browser will ask you to keep this file or discard. Click on keep to save JS file on your computer.
+* The first step is to download form script generator library(constant throughout the organisation). This file contains all business logic and SKD properties. After you click on download browser will ask you to keep this file or discard. Click on keep to save JS file on your computer.
 ![Import Solution](https://raw.githubusercontent.com/mihirkadam/FormScriptGenerator/master/Form%20Script%20Generator/Form%20Script%20Generator/Images/Installation-7.png)
 
 ![Import Solution](https://github.com/mihirkadam/FormScriptGenerator/blob/master/Form%20Script%20Generator/Form%20Script%20Generator/Images/Installation-8.png?raw=true)
