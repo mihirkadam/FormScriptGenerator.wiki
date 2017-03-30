@@ -14,7 +14,7 @@ Kindly follow below steps to use Form Script Generator and speed up your develop
 3. [Configuration](/mihirkadam/FormScriptGenerator/wiki/Configuration)
 4. [Examples](/mihirkadam/FormScriptGenerator/wiki/Examples)
 
-To know more about what all SDK properties present in Form Script generator please refer below links
+To know more about SDK properties present in Form Script generator please refer below links
 
 1. [Field Properties](/mihirkadam/FormScriptGenerator/wiki/Field-Properties)
 2. [Form Properties](/mihirkadam/FormScriptGenerator/wiki/Form-Properties)
