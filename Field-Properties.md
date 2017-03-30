@@ -229,17 +229,17 @@ MK.FSGEntity.field.description.fireOnChange = true;
 # addCustomView
 Adds a new view for the lookup dialogue box.<br/>
 Object contains parameter<br/>
-- viewId
+- viewId <br/>
           Type: String: The string representation of a GUID for a view.
-- entityName
+- entityName <br/>
           Type: String: The name of the entity.
-- viewDisplayName
+- viewDisplayName<br/>
           Type: String: The name of the view.
-- fetchXml
+- fetchXml<br/>
           Type: String: The fetchXml query for the view.
-- layoutXml
+- layoutXml<br/>
           Type: String: The XML that defines the layout of the view.
-- isDefault
+- isDefault<br/>
           Type: Boolean: Whether the view should be the default view.
 
  ```javascript
