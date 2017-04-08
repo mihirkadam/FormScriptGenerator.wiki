@@ -246,3 +246,109 @@ Object contains parameter<br/>
 //Type : Object
 Pending
 ```
+
+# setDefaultView
+set the ID value of the default lookup dialog view.
+ ```javascript
+//Type : String
+ MK.FSGEntity.field.parentaccountid.defaultView = "D234426E-1F37-4944-9255-50E19B541C4C";
+```
+
+# setNotification
+Display a message near the control to indicate that data isn’t valid.<br/>
+Object contains parameter<br/>
+- message<br/>
+Type: String: The message to display.<br/>
+- uniqueId<br/>
+Type: String: The ID to use to clear just this message when using clearNotification.<br/>
+ ```javascript
+//Type : Object
+MK.FSGEntity.field.name.notification = { message: "Enter Appropriate", uniqueId: "1"}
+```
+
+# clearNotification
+Remove a message already displayed for a control.
+ ```javascript
+//Type : String
+ MK.FSGEntity.field.name.clearNotification = "1";
+```
+
+# addPreSearch
+Use this method to apply changes to lookups based on values current just as the user is about to view results for the lookup.
+ ```javascript
+//Type : Function
+ MK.FSGEntity.field.parentaccountid.addPreSearch = ExampleFSG.filterCondition;
+ExampleFSG.filterCondition this is function referance.
+```
+
+# removePreSearch
+ Use this method to remove event handler functions that have previously been set for the PreSearch event.
+ ```javascript
+//Type : Function
+MK.FSGEntity.field.parentaccountid.removePreSearch = ExampleFSG.filterCondition;
+ExampleFSG.filterCondition this is function referance.
+```
+
+# removePreSearch
+ Use this method to remove event handler functions that have previously been set for the PreSearch event.
+ ```javascript
+//Type : Function
+MK.FSGEntity.field.parentaccountid.removePreSearch = ExampleFSG.filterCondition;
+ExampleFSG.filterCondition this is function referance.
+```
+
+# addCustomFilter
+Use to add filters to the results displayed in the lookup. Each filter will be combined with any previously added filters as an “AND” condition.<br/>
+Object contains below parameter<br/>
+- filter
+Type: String: XML filter condition for lookup.<br/>
+- entityName
+Type: String: The name of the entity.<br/>
+Example : "account"
+ ```javascript
+//Type : Object
+ var filterXML = "<filter type='and'><condition attribute='customertypecode' operator='eq' value='1' /></filter>";
+ MK.FSGEntity.field.parentaccountid.addCustomFilter = { filter: filterXML, entityName: "account" };
+```
+
+# getInitialValue
+Returns a value that represents the value set for an OptionSet or Boolean attribute when the form opened.
+ ```javascript
+//Type : Number
+var initialValue = MK.FSGEntity.field.preferredcontactmethodcode.initialValue
+```
+
+# getSelectedOption
+Returns the option object that is selected in an optionset attribute..
+ ```javascript
+//Type : Object
+var selectedOption = MK.FSGEntity.field.preferredcontactmethodcode.selectedOption
+```
+
+# getOptions
+Returns the option object that is selected in an optionset attribute..
+ ```javascript
+//Type : Array
+ var options = MK.FSGEntity.field.preferredcontactmethodcode.options
+```
+
+# getText
+Returns a string value of the text for the currently selected option for an optionset attribute.
+ ```javascript
+//Type : String
+var text = MK.FSGEntity.field.preferredcontactmethodcode.text
+```
+
+# getShowTime
+Get whether a date control shows the time portion of the date.
+ ```javascript
+//Type : Boolean
+var showTime = MK.FSGEntity.field.createdon.showTime
+```
+
+# setShowTime
+Specify whether a date control should show the time portion of the date.
+ ```javascript
+//Type : Boolean
+MK.FSGEntity.field.createdon.showTime = false;
+```
