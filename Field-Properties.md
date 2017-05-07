@@ -289,14 +289,6 @@ MK.FSGEntity.field.parentaccountid.removePreSearch = ExampleFSG.filterCondition;
 ExampleFSG.filterCondition this is function referance.
 ```
 
-# removePreSearch
- Use this method to remove event handler functions that have previously been set for the PreSearch event.
- ```javascript
-//Type : Function
-MK.FSGEntity.field.parentaccountid.removePreSearch = ExampleFSG.filterCondition;
-ExampleFSG.filterCondition this is function referance.
-```
-
 # addCustomFilter
 Use to add filters to the results displayed in the lookup. Each filter will be combined with any previously added filters as an “AND” condition.<br/>
 Object contains below parameter<br/>
