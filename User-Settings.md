@@ -1,8 +1,9 @@
 
 # strictRule
-If set to false, then "Form script generator" will not throw an error when control or attribute not found for field/tab/section.
-Use this property on form load function.
+Form script generator validates each control or attributes present on the form. If attribute or control not found for particular field/section/tab then it will throw an error.</br> 
+To disable this property just set to false.</br> 
 
+Use this property on form load function.</br> 
 ```javascript
 //Type : boolean
 //default: true
