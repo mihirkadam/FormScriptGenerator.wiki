@@ -1,6 +1,7 @@
 
 # strictRule
 Form script generator validates each control or attributes present on the form. If attribute or control not found for particular field/section/tab then it will throw an error.</br> 
+
 To disable this property just set to false.</br> 
 
 Use this property on form load function.</br> 
